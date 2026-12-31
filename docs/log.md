@@ -144,6 +144,14 @@ Append-only. Newest entries at the bottom.
 
 - [[cli-routing]], [[cli]]: the report names the apps of a project without a root `package.json`.
 
+## [2026-12-26] update | strict default of TypeScript 6
+
+- [[config-audit]], [[limitations]]: a missing `strict` is judged by the TypeScript version of the project.
+
+## [2026-12-26] update | settings of referenced configs
+
+- [[config-audit]], [[limitations]]: `noImplicitAny: false` behind a solution file without its own `compilerOptions` is a warning at the file that writes it.
+
 ## [2026-12-28] design | MCP server
 
 - [[mcp-server]]: proposed design, not built. Added the `mcp-builder` skill under `.claude/skills/`.
@@ -151,3 +159,7 @@ Append-only. Newest entries at the bottom.
 ## [2026-12-28] build | muraqib-mcp
 
 - [[mcp-server]]: built in `mcp/` with context, audit and verify tools.
+
+## [2026-12-31] update | calls with arguments on several lines
+
+- [[guards]], [[limitations]]: `ASYNC_FLOATING_PROMISE` follows the chain from the closing parenthesis of the call.
